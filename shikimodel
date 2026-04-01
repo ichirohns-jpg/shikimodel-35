@@ -1,0 +1,4 @@
+const CONFIG = {
+    // 【ここに、今スマホに出ているURLを貼り付けるだけ！】
+    GAS: "https://script.google.com/macros/s/AKfycbxv3BKO8YGfDxrEaWTmmMf7eLFs1XkWp_LhGK8Pj414tzoxmK0tzTsLvhTmKJe0lsDZ/exec"
+};
